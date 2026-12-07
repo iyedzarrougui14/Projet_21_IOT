@@ -1,0 +1,110 @@
+[
+ {
+  "t": 1796599081.5479045,
+  "kind": "question",
+  "text": "je veux savoir la scene maintenant : un homme barbu portant des lunettes et un pull à rayures est assis dans une pièce intérieure",
+  "image": "scene.jpg"
+ },
+ {
+  "t": 1796599110.3357108,
+  "kind": "question",
+  "text": "Je veux savoir la description de cette scène, maintenant. : Je vois un homme avec des lunettes qui regarde vers le bas.",
+  "image": "scene.jpg"
+ },
+ {
+  "t": 1796599308.635203,
+  "kind": "billet",
+  "text": "Je ne vois aucun billet. Pose-le à plat devant la caméra.",
+  "image": "object.jpg"
+ },
+ {
+  "t": 1796599363.370352,
+  "kind": "medicament",
+  "text": "Je n'arrive pas à lire le médicament. ce n'est pas un medicament, c'est un shampooing.",
+  "image": "object.jpg"
+ },
+ {
+  "t": 1796599407.7210422,
+  "kind": "medicament",
+  "text": "Médicament : FORCAPIL. Posologie non visible. Date d'expiration non visible. En cas de doute, demande à un pharmacien.",
+  "image": "object.jpg"
+ },
+ {
+  "t": 1796599510.4944246,
+  "kind": "billet",
+  "text": "Je ne vois aucun billet. Pose-le à plat devant la caméra.",
+  "image": "object.jpg"
+ },
+ {
+  "t": 1796600308.6629515,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796600806.6379738,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796602469.095637,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796602821.1646817,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796602945.3729825,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796603887.4522564,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796604785.5135298,
+  "kind": "produit",
+  "text": "Produit cosmétique : FORCAPIL, marque A KO PHARMA, FORTIFIANT. Pour plus de détails, montre : face arriere pour les ingredients, code-barres. Tape d pour les détails.",
+  "image": "product.jpg"
+ },
+ {
+  "t": 1796604832.4767494,
+  "kind": "produit",
+  "text": "Produit alimentaire : Une personne tient une boîte de complément alimentaire blanche en plastique, sur laquelle est collée une étiquette avec du texte en français. Je ne suis pas sûr de cette identification. Pour plus de détails, montre : face avant pour la marque et le nom du produit, face arrière pour les ingrédients. Tape d pour les détails.",
+  "image": "product.jpg"
+ },
+ {
+  "t": 1796604880.2264562,
+  "kind": "produit",
+  "text": "Produit : Une bouteille de complément alimentaire tenue à la main, avec un texte partiellement flou sur l'étiquette. Je ne suis pas sûr de cette identification. Pour plus de détails, montre : face avant pour la marque et le nom du produit, face arriere complete pour les ingredients. Tape d pour les détails.",
+  "image": "product.jpg"
+ },
+ {
+  "t": 1796672890.5187535,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796673064.771441,
+  "kind": "sos",
+  "text": "Alerte SOS envoyée",
+  "image": null
+ },
+ {
+  "t": 1796675122.3729658,
+  "kind": "question",
+  "text": "décris ce qui se passe ! : Un homme portant des lunettes se tient assis à l'intérieur dans une pièce sombre.",
+  "image": "scene.jpg"
+ }
+]
